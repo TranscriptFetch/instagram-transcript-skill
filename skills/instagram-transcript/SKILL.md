@@ -7,7 +7,7 @@ homepage: https://transcriptfetch.com
 
 # Instagram transcripts (TranscriptFetch)
 
-Transcribe Instagram videos (text plus timestamped segments) with TranscriptFetch, one at a time or many at once, and find the videos by search or profile.
+Transcribe Instagram videos (text plus timestamped segments) with the TranscriptFetch [Instagram transcript API](https://transcriptfetch.com/instagram-transcript-api), one at a time or many at once, and find the videos by search or profile.
 
 - API base: `$TRANSCRIPTFETCH_BASE_URL` if set, otherwise `https://transcriptfetch.com`. Below, `BASE` means that value.
 - Key: `$TRANSCRIPTFETCH_API_KEY`. Every request sends `Authorization: Bearer $TRANSCRIPTFETCH_API_KEY`.
